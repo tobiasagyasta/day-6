@@ -16,6 +16,8 @@
 body {
   font-family: "Open Sans", sans-serif;
   color: var(--main-color);
+  min-height: 100vh;
+  background: linear-gradient(to top right, #eebe6c 0%, #ca7c4e 100%);
 }
 
 .frame {
@@ -74,7 +76,7 @@ body {
   justify-content: center;
 }
 
-.profile:hover #wrapper-circle {
+.avatar:hover #wrapper-circle {
   transform: translateX(-50%) rotate(-360deg);
 }
 
@@ -90,7 +92,7 @@ body {
   align-items: center;
   justify-content: center;
 }
-.profile:hover #img-circle {
+.avatar:hover #img-circle {
   transform: rotate(720deg);
   transition: transform 2s ease;
 }
@@ -165,7 +167,7 @@ body {
   color: white;
 }
 .profile-btn:last-child {
-  margin-bottom: 4.2em;
+  margin-bottom: 3em;
 }
 
 .small-box {
@@ -178,6 +180,10 @@ body {
   border-left: 1px solid transparent;
   border-bottom: 1px solid white;
   transition: background-color 0.3s ease;
+}
+
+.small-box:last-child {
+  border-bottom: none;
 }
 
 .small-box:hover {
