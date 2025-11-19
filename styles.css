@@ -87,14 +87,13 @@ body {
   border-radius: 50%;
   border-left: 2px solid transparent;
   padding: 0.2rem;
-
+  transition: transform 2s ease;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .avatar:hover #img-circle {
   transform: rotate(720deg);
-  transition: transform 2s ease;
 }
 
 #img-inner {
