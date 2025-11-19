@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+:root {
+  --main-color: rgb(120, 100, 80);
+  --secondary-color: rgb(245, 232, 223);
+  --transition-color: rgb(225, 207, 194);
+  --button-transition-color: #786450;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: var(--main-color);
+}
+
+.frame {
+  padding: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  margin-top: -200px;
+  margin-left: -200px;
+  border-radius: 2px;
+  box-shadow: 4px 8px 16px 0 rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background: #fff;
+  font-family: "Open Sans", Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  height: 100%;
+  width: 100%;
+}
+
+.profile {
+  grid-area: 1 / 1 / 7 / 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+#wrapper-circle {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%) rotate(0deg);
+  width: 140px;
+  height: 140px;
+  border: 2px solid black;
+  border-radius: 50%;
+  padding: 0.3rem;
+  padding-bottom: 0;
+  border-right: 2px solid transparent;
+  transition: transform 2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile:hover #wrapper-circle {
+  transform: translateX(-50%) rotate(-360deg);
+}
+
+#img-circle {
+  position: absolute;
+  inset: 3px;
+  border: 2px solid black;
+  border-radius: 50%;
+  border-left: 2px solid transparent;
+  padding: 0.2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile:hover #img-circle {
+  transform: rotate(720deg);
+  transition: transform 2s ease;
+}
+
+#img-inner {
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#img-inner img {
+  position: absolute;
+  top: 40px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  text-align: center;
+  margin-top: 8em;
+  margin-bottom: 3.1em;
+}
+
+#name {
+  margin-top: 2em;
+  margin-bottom: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+#title {
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 15px;
+  font-weight: 400;
+}
+.posts {
+  grid-area: 1 / 4 / 3 / 6;
+  width: 100%;
+}
+.likes {
+  grid-area: 3 / 4 / 5 / 6;
+}
+.followers {
+  grid-area: 5 / 4 / 7 / 6;
+}
+
+.profile-btn {
+  width: 56%;
+  margin: 0.5em auto;
+  padding: 0.7em;
+  border: 1px solid var(--main-color);
+  border-radius: 25px;
+  background-color: transparent;
+  color: var(--main-color);
+  font-size: 12px;
+  font-weight: 550;
+  transition: all 0.3s ease;
+}
+.profile-btn:hover {
+  background-color: var(--button-transition-color);
+  border: 1px solid var(--button-transition-color);
+  color: white;
+}
+.profile-btn:last-child {
+  margin-bottom: 4.2em;
+}
+
+.small-box {
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-left: 1px solid transparent;
+  border-bottom: 1px solid white;
+  transition: background-color 0.3s ease;
+}
+
+.small-box:hover {
+  cursor: pointer;
+  background-color: var(--transition-color);
+}
+.number {
+  margin-bottom: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+.box-info {
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 10px;
+  font-weight: 400;
+}
